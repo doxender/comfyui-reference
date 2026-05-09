@@ -1,0 +1,12 @@
+# Editor / OS
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temp scratch
+*.tmp
+*.bak
+*~
